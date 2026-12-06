@@ -23,7 +23,7 @@
     "e2e:smoke": "playwright test --config playwright.smoke.config.ts"
   },
   "dependencies": {
-    "@lospor/core": "github:kaloyandjunow-prog/lospor-core#v10.3.0",
+    "@lospor/core": "github:kaloyandjunow-prog/lospor-core#v10.11.0",
     "lucide-react": "^1.88.0",
     "next": "16.5.0",
     "react": "19.3.1",

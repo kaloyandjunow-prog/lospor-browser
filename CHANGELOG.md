@@ -6,6 +6,7 @@ Released with Hospital 1.17.0. No code change.
 
 ### Changed
 
+- `@lospor/core` is pinned to v10.11.0 (was v10.3.0), so the browser reads the same descriptions and keys as the API.
 - `minimatch` is pinned to 11.0.10 (advisories GHSA-cf2h-pxjq-68xw, GHSA-c859-jr93-m5j4, GHSA-hqmv-qgp3-jx75, GHSA-3924-r96c-gp9w); Next 16.5.0 and the minor
   updates of the other packages. `npm audit` finds nothing.
 
