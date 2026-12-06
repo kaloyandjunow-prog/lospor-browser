@@ -1,5 +1,14 @@
 # Changelog - LOSPOR Database
 
+## [0.11.4] - 2026-12-06
+
+Released with Hospital 1.17.0. No code change.
+
+### Changed
+
+- `minimatch` is pinned to 11.0.10 (advisories GHSA-cf2h-pxjq-68xw, GHSA-c859-jr93-m5j4, GHSA-hqmv-qgp3-jx75, GHSA-3924-r96c-gp9w); Next 16.5.0 and the minor
+  updates of the other packages. `npm audit` finds nothing.
+
 ## [0.11.3] - 2026-12-01
 
 ### Security
